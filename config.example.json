@@ -1,0 +1,58 @@
+{
+  "wechat": {
+    "expected_version": "4.2.1.11",
+    "exe_path": ""
+  },
+  "listen": {
+    "all": false,
+    "chats": ["文件传输助手", "测试群"],
+    "interval": 1.0
+  },
+  "reply": {
+    "cooldown": 10,
+    "max_replies_per_minute": 4,
+    "min_send_interval": 4,
+    "max_sends_per_hour": 30,
+    "max_sends_per_day": 120,
+    "quiet_hours": "23:30-08:00",
+    "send_jitter": 0.3,
+    "ai_timeout": 120,
+    "rules": [
+      {
+        "chat": "文件传输助手",
+        "match": "contains",
+        "keyword": "ping",
+        "reply": "pong",
+        "cooldown": 5
+      },
+      {
+        "chat": "文件传输助手",
+        "match": "regex",
+        "keyword": "^你好[！!]?$",
+        "reply": "你好呀～我是自动回复机器人",
+        "cooldown": 60
+      },
+      {
+        "chat": "测试群",
+        "match": "regex",
+        "keyword": "(?i)(?<![a-z])cc(?![a-z])",
+        "ai": true,
+        "ai_prompt": "你是微信群聊里的智能助手。群成员「{name}」在群「{chat}」里说：{content}\n消息里单独出现的 CC 是召唤你的词，忽略即可。请直接用自然、口语化的中文回答，不超过100个字；不要用 Markdown、不要罗列链接。如果问的是聊天记录/之前说过什么，依据后面附带的群聊记录总结；涉及外部事实、新闻、数字、时效性信息时，先用 WebSearch 查证再答。",
+        "reply": [
+          "@{name} 在的在的，你说～",
+          "@{name} 收到！我在呢，需要我做什么？",
+          "@{name} 听到啦，{content} 这事我看看哈",
+          "@{name} 来了来了，找我啥事？",
+          "在呢在呢，{name} 你说什么我都听着的"
+        ],
+        "cooldown": 15
+      }
+    ]
+  },
+  "welcome": {
+    "enabled": false,
+    "groups": [],
+    "template": "欢迎 {name} 加入本群 👋",
+    "interval": 10
+  }
+}

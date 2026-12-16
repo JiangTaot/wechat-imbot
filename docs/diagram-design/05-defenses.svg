@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1280" height="720" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="05-defenses-title 05-defenses-desc" id="d-05-defenses-root">
+        <title id="05-defenses-title">微信设下的五道门槛，imbot 的五种应对</title>
+        <desc id="05-defenses-desc">五组一一对应的防护与应对：本地库加密对应内存取密钥，控件树开关对应改 gate 字节，按键被拦对应 ValuePattern，版本更新对应锁死 4.2.1.11，行为风控对应拟人节奏与限速。</desc>
+        <defs>
+      <style>@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500;600&amp;family=Noto+Serif:ital@0;1&amp;family=Noto+Sans+KR:wght@400;500;600&amp;family=Noto+Serif+KR:wght@400&amp;family=Noto+Sans+TC:wght@400;500;600&amp;family=Noto+Serif+TC:wght@400&amp;display=swap');
+      #d-05-defenses-root { --color-paper:   #f5f5f5;
+      --color-ink:     #2d3142;
+      --color-muted:   #4f5d75;
+      --color-accent:  #bf4520;
+      --font-sans:     'Geist', 'Noto Sans SC', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', 'Noto Serif SC', 'Songti SC', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace; }
+      #d-05-defenses-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #d-05-defenses-root .diagram-container { width: 100%; overflow-x: auto; }
+      @media print {
+#d-05-defenses-root .diagram-container { overflow-x: visible; }
+}</style><pattern id="d-05-defenses-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#2d3142" fill-opacity="0.10"/></pattern></defs>
+        <rect width="100%" height="100%" fill="#f5f5f5"/>
+        <rect width="100%" height="100%" fill="url(#d-05-defenses-dots)" opacity="0.55"/>
+
+        <g aria-hidden="true">
+          <rect x="80" y="240" width="224" height="48" fill="#2d3142" data-role="rail" data-step="crypto" data-index="1" fill-opacity="0.05"/>
+          <rect x="304" y="240" width="224" height="48" fill="#2d3142" data-role="rail" data-step="gate" data-index="2" fill-opacity="0.09"/>
+          <rect x="528" y="240" width="224" height="48" fill="#2d3142" data-role="rail" data-step="keys" data-index="3" fill-opacity="0.05"/>
+          <rect x="752" y="240" width="224" height="48" fill="#2d3142" data-role="rail" data-step="update" data-index="4" fill-opacity="0.09"/>
+          <rect x="976" y="240" width="224" height="48" fill="#bf4520" data-role="rail" data-step="risk" data-index="5" data-focal="true" fill-opacity="0.08"/>
+          <line x1="976" y1="240" x2="1200" y2="240" stroke="#bf4520" stroke-width="1"/>
+          <line x1="976" y1="288" x2="1200" y2="288" stroke="#bf4520" stroke-width="1"/>
+        </g>
+
+        <g font-family="'Geist Mono', monospace" font-size="8" font-weight="600" letter-spacing="0.14em" text-anchor="middle">
+          <text x="192" y="164" fill="#4f5d75" data-role="number" data-step="crypto">01</text><line x1="192" y1="184" x2="192" y2="220" stroke="#bfc0c0"/>
+          <text x="416" y="164" fill="#4f5d75" data-role="number" data-step="gate">02</text><line x1="416" y1="184" x2="416" y2="220" stroke="#bfc0c0"/>
+          <text x="640" y="164" fill="#4f5d75" data-role="number" data-step="keys">03</text><line x1="640" y1="184" x2="640" y2="220" stroke="#bfc0c0"/>
+          <text x="864" y="164" fill="#4f5d75" data-role="number" data-step="update">04</text><line x1="864" y1="184" x2="864" y2="220" stroke="#bfc0c0"/>
+          <text x="1088" y="164" fill="#bf4520" data-role="number" data-step="risk">05</text><line x1="1088" y1="184" x2="1088" y2="220" stroke="#bf4520"/>
+        </g>
+
+        <g aria-hidden="true" fill="#f5f5f5" stroke-width="1">
+          <circle cx="192" cy="264" r="36" stroke="#2d3142" data-role="medallion" data-step="crypto"/>
+          <circle cx="416" cy="264" r="36" stroke="#2d3142" data-role="medallion" data-step="gate"/>
+          <circle cx="640" cy="264" r="36" stroke="#2d3142" data-role="medallion" data-step="keys"/>
+          <circle cx="864" cy="264" r="36" stroke="#2d3142" data-role="medallion" data-step="update"/>
+          <circle cx="1088" cy="264" r="36" fill="#f5f5f5" stroke="none"/>
+          <circle cx="1088" cy="264" r="36" fill="#bf4520" stroke="#bf4520" data-role="medallion" data-step="risk" data-focal="true" fill-opacity="0.08"/>
+        </g>
+
+        <g text-anchor="middle">
+          <text x="192" y="360" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">本地库加密</text>
+          <text x="192" y="388" fill="#4f5d75" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">从进程内存取密钥</text>
+          <text x="192" y="408" fill="#4f5d75" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">再解密只读副本</text>
+
+          <text x="416" y="360" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">控件树开关</text>
+          <text x="416" y="388" fill="#4f5d75" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">把 gate 字节 0 改成 1</text>
+          <text x="416" y="408" fill="#4f5d75" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">不注入、不挂 DLL</text>
+
+          <text x="640" y="360" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">按键被拦</text>
+          <text x="640" y="388" fill="#4f5d75" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">ValuePattern 写输入框</text>
+          <text x="640" y="408" fill="#4f5d75" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">再点『发送』按钮</text>
+
+          <text x="864" y="360" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">版本更新</text>
+          <text x="864" y="388" fill="#4f5d75" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">更新器改名 · hosts 屏蔽</text>
+          <text x="864" y="408" fill="#4f5d75" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">安装目录禁写 · 留备份</text>
+
+          <text x="1088" y="360" fill="#bf4520" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">行为风控</text>
+          <text x="1088" y="388" fill="#4f5d75" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">拟人节奏 + 限速</text>
+          <text x="1088" y="408" fill="#4f5d75" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">夜间静默 + 防自循环</text>
+        </g>
+
+        <line x1="40" y1="600" x2="1240" y2="600" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.10"/>
+        <text x="40" y="620" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
+        <circle cx="52" cy="640" r="8" fill="#f5f5f5" stroke="#2d3142"/>
+        <text x="68" y="644" fill="#4f5d75" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">普通关卡</text>
+        <circle cx="168" cy="640" r="8" fill="#bf4520" stroke="#bf4520" fill-opacity="0.08"/>
+        <text x="184" y="644" fill="#4f5d75" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">重点关卡</text>
+        <text x="288" y="644" fill="#4f5d75" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">左起每一列：上面是微信的防护，下面是对应的应对。</text>
+      </svg>

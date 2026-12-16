@@ -1,0 +1,24 @@
+[project]
+name = "im-bot"
+version = "0.1.0"
+description = "微信个人号（桌面端）机器人：自动收发消息 / 群管理"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pypinyin>=0.55.0",
+    "wechatauto-replica>=1.3.0.3",
+    "winsdk>=1.0.0b10",
+]
+
+[project.scripts]
+imbot = "wxbot.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["wxbot"]
+
+[tool.uv]
+package = true

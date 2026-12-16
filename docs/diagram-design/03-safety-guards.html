@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>imbot 四道安全小关卡 · Diagram Design</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&family=Noto+Serif+SC:wght@400&family=Noto+Sans+SC:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper:   #f5f5f5;
+      --color-ink:     #2d3142;
+      --color-muted:   #4f5d75;
+      --color-accent:  #bf4520;
+      --font-sans:     'Geist', 'Noto Sans SC', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', 'Noto Serif SC', 'Songti SC', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace;
+    }
+    body { font-family: var(--font-sans); background: var(--color-paper); color: var(--color-ink); min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 1280px; width: 100%; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    .eyebrow { font-family: var(--font-mono); font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--color-muted); margin-bottom: 0.5rem; }
+    h1 { font-family: var(--font-serif); font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem); font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; color: var(--color-ink); margin-bottom: 1.5rem; }
+    svg { width: 100%; min-width: 1280px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Steps · Diagram Design</p>
+    <h1>四道安全小关卡：想回复？先过关</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="03-safety-guards-title 03-safety-guards-desc">
+        <title id="03-safety-guards-title">四道安全小关卡：想回复？先过关</title>
+        <desc id="03-safety-guards-desc">四个依次检查的关卡：同群冷却十五秒、全局限速保险丝、夜间静默时段、发送间隔随机抖动。</desc>
+        <defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.10)"/></pattern></defs>
+        <rect width="100%" height="100%" fill="#f5f5f5"/>
+        <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
+
+        <g aria-hidden="true">
+          <rect x="192" y="240" width="224" height="48" fill="rgba(45,49,66,0.05)" data-role="rail" data-step="cool" data-index="1"/>
+          <rect x="416" y="240" width="224" height="48" fill="rgba(191,69,32,0.08)" data-role="rail" data-step="fuse" data-index="2" data-focal="true"/>
+          <line x1="416" y1="240" x2="640" y2="240" stroke="#bf4520" stroke-width="1"/>
+          <line x1="416" y1="288" x2="640" y2="288" stroke="#bf4520" stroke-width="1"/>
+          <rect x="640" y="240" width="224" height="48" fill="rgba(45,49,66,0.09)" data-role="rail" data-step="quiet" data-index="3"/>
+          <rect x="864" y="240" width="224" height="48" fill="rgba(45,49,66,0.05)" data-role="rail" data-step="slow" data-index="4"/>
+        </g>
+
+        <g font-family="'Geist Mono', monospace" font-size="8" font-weight="600" letter-spacing="0.14em" text-anchor="middle">
+          <text x="304" y="164" fill="#4f5d75" data-role="number" data-step="cool">01</text><line x1="304" y1="184" x2="304" y2="220" stroke="#bfc0c0"/>
+          <text x="528" y="164" fill="#bf4520" data-role="number" data-step="fuse">02</text><line x1="528" y1="184" x2="528" y2="220" stroke="#bf4520"/>
+          <text x="752" y="164" fill="#4f5d75" data-role="number" data-step="quiet">03</text><line x1="752" y1="184" x2="752" y2="220" stroke="#bfc0c0"/>
+          <text x="976" y="164" fill="#4f5d75" data-role="number" data-step="slow">04</text><line x1="976" y1="184" x2="976" y2="220" stroke="#bfc0c0"/>
+        </g>
+
+        <g aria-hidden="true" fill="#f5f5f5" stroke-width="1">
+          <circle cx="304" cy="264" r="36" stroke="#2d3142" data-role="medallion" data-step="cool"/>
+          <circle cx="528" cy="264" r="36" fill="#f5f5f5" stroke="none"/>
+          <circle cx="528" cy="264" r="36" fill="rgba(191,69,32,0.08)" stroke="#bf4520" data-role="medallion" data-step="fuse" data-focal="true"/>
+          <circle cx="752" cy="264" r="36" stroke="#2d3142" data-role="medallion" data-step="quiet"/>
+          <circle cx="976" cy="264" r="36" stroke="#2d3142" data-role="medallion" data-step="slow"/>
+        </g>
+
+        <g text-anchor="middle">
+          <text x="304" y="360" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">冷却</text>
+          <text x="304" y="388" fill="#4f5d75" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">同一个群 15 秒内</text>
+          <text x="304" y="408" fill="#4f5d75" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">只理一次</text>
+
+          <text x="528" y="360" fill="#bf4520" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">保险丝</text>
+          <text x="528" y="388" fill="#4f5d75" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">每分钟 ≤4 · 每小时 ≤30</text>
+          <text x="528" y="408" fill="#4f5d75" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">每天 ≤120 条</text>
+
+          <text x="752" y="360" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">夜间静默</text>
+          <text x="752" y="388" fill="#4f5d75" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">23:30 到早上 8:00</text>
+          <text x="752" y="408" fill="#4f5d75" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">触发也不回</text>
+
+          <text x="976" y="360" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">慢慢发</text>
+          <text x="976" y="388" fill="#4f5d75" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">两次发送至少隔</text>
+          <text x="976" y="408" fill="#4f5d75" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">4~5.2 秒</text>
+        </g>
+
+        <line x1="40" y1="600" x2="1240" y2="600" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/>
+        <text x="40" y="620" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
+        <circle cx="52" cy="640" r="8" fill="#f5f5f5" stroke="#2d3142"/>
+        <text x="68" y="644" fill="#4f5d75" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">普通关卡</text>
+        <circle cx="168" cy="640" r="8" fill="rgba(191,69,32,0.08)" stroke="#bf4520"/>
+        <text x="184" y="644" fill="#4f5d75" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">重点关卡</text>
+        <text x="288" y="644" fill="#4f5d75" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">四道关卡依次检查——任何一关没过，这条就不回。</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

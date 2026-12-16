@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local runtime / private data
+config.json
+media_cache/
+wechatauto_logs/
+listener_watermark.json
+imbot-test.png
+ai-daily-*.txt
+信息渠道.md
+docs/compare/
+docs/*.drawio
+docs/*.png
